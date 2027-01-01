@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&random=false&width=640&lines=Front-End+Engineer;React+%2F+Next.js+Specialist;4%2B+Years+Shipping+Production+Software" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=22&pause=1200&color=38BDF8&center=true&vCenter=true&random=false&width=640&lines=Front-End+Engineer;React+%2F+Next.js+Specialist;5%2B+Years+Shipping+Production+Software" alt="Typing SVG" />
 
 **Senior Front-End Engineer · React & Next.js**
 
@@ -17,7 +17,7 @@
 ## 👨‍💻 About Me
 
 ```text
-Front-end engineer with 4+ years shipping production software —
+Front-end engineer with 5+ years shipping production software —
 from interactive e-learning platforms to enterprise SaaS dashboards.
 
 ▸ Architecting scalable Next.js apps (SSR / ISR / App Router)
